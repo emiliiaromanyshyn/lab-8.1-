@@ -1,0 +1,5 @@
+﻿  pch.cpp
+  UnitTest8 іт.cpp
+     Creating library C:\Users\Emilia_2\source\repos\лаб 8.1 іт\x64\Debug\UnitTest8 іт.lib and object C:\Users\Emilia_2\source\repos\лаб 8.1 іт\x64\Debug\UnitTest8 іт.exp
+LINK : warning LNK4232: name UnitTest8 іт.dll contains non-ASCII characters, DLL may not load on system with ANSI codepage other than 1251
+  UnitTest8 іт.vcxproj -> C:\Users\Emilia_2\source\repos\лаб 8.1 іт\x64\Debug\UnitTest8 іт.dll

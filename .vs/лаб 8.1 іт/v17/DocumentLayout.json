@@ -1,0 +1,66 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Emilia_2\\source\\repos\\\u043B\u0430\u0431 8.1 \u0456\u0442\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{44BB4E52-6032-2539-1BF7-DF9F1973E5AC}|UnitTest8 \u0456\u0442\\UnitTest8 \u0456\u0442.vcxproj|C:\\Users\\Emilia_2\\source\\repos\\\u043B\u0430\u0431 8.1 \u0456\u0442\\UnitTest8 \u0456\u0442\\UnitTest8 \u0456\u0442.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{44BB4E52-6032-2539-1BF7-DF9F1973E5AC}|UnitTest8 \u0456\u0442\\UnitTest8 \u0456\u0442.vcxproj|solutionrelative:UnitTest8 \u0456\u0442\\UnitTest8 \u0456\u0442.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{355F649E-9037-4A0F-8CD1-1AB46382B295}|\u043B\u0430\u0431 8.1 \u0456\u0442\\\u043B\u0430\u0431 8.1 \u0456\u0442.vcxproj|C:\\Users\\Emilia_2\\source\\repos\\\u043B\u0430\u0431 8.1 \u0456\u0442\\\u043B\u0430\u0431 8.1 \u0456\u0442\\\u043B\u0430\u0431 8.1 \u0456\u0442.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{355F649E-9037-4A0F-8CD1-1AB46382B295}|\u043B\u0430\u0431 8.1 \u0456\u0442\\\u043B\u0430\u0431 8.1 \u0456\u0442.vcxproj|solutionrelative:\u043B\u0430\u0431 8.1 \u0456\u0442\\\u043B\u0430\u0431 8.1 \u0456\u0442.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 229,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest8 \u0456\u0442.cpp",
+              "DocumentMoniker": "C:\\Users\\Emilia_2\\source\\repos\\\u043B\u0430\u0431 8.1 \u0456\u0442\\UnitTest8 \u0456\u0442\\UnitTest8 \u0456\u0442.cpp",
+              "RelativeDocumentMoniker": "UnitTest8 \u0456\u0442\\UnitTest8 \u0456\u0442.cpp",
+              "ToolTip": "C:\\Users\\Emilia_2\\source\\repos\\\u043B\u0430\u0431 8.1 \u0456\u0442\\UnitTest8 \u0456\u0442\\UnitTest8 \u0456\u0442.cpp",
+              "RelativeToolTip": "UnitTest8 \u0456\u0442\\UnitTest8 \u0456\u0442.cpp",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-10T17:12:54.551Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "\u043B\u0430\u0431 8.1 \u0456\u0442.cpp",
+              "DocumentMoniker": "C:\\Users\\Emilia_2\\source\\repos\\\u043B\u0430\u0431 8.1 \u0456\u0442\\\u043B\u0430\u0431 8.1 \u0456\u0442\\\u043B\u0430\u0431 8.1 \u0456\u0442.cpp",
+              "RelativeDocumentMoniker": "\u043B\u0430\u0431 8.1 \u0456\u0442\\\u043B\u0430\u0431 8.1 \u0456\u0442.cpp",
+              "ToolTip": "C:\\Users\\Emilia_2\\source\\repos\\\u043B\u0430\u0431 8.1 \u0456\u0442\\\u043B\u0430\u0431 8.1 \u0456\u0442\\\u043B\u0430\u0431 8.1 \u0456\u0442.cpp",
+              "RelativeToolTip": "\u043B\u0430\u0431 8.1 \u0456\u0442\\\u043B\u0430\u0431 8.1 \u0456\u0442.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-10T16:32:34.406Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
